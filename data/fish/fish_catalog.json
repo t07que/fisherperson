@@ -1,0 +1,93 @@
+﻿[
+  {
+    "id": "goldfish",
+    "name": "Goldfish",
+    "description": "A cheerful common fish. Perfect for beginners.",
+    "rarity": "common",
+    "size": "small",
+    "habitat": "pond",
+    "color_primary": "#F4A438",
+    "color_secondary": "#E8763A",
+    "aquarium_value": 10,
+    "catch_difficulty": 1,
+    "model": "res://assets/models/fish/goldfish.glb"
+  },
+  {
+    "id": "bluegill",
+    "name": "Bluegill",
+    "description": "Feisty little fighter with a brilliant blue shimmer.",
+    "rarity": "common",
+    "size": "small",
+    "habitat": "lake",
+    "color_primary": "#4A90D9",
+    "color_secondary": "#F5C842",
+    "aquarium_value": 15,
+    "catch_difficulty": 2,
+    "model": "res://assets/models/fish/bluegill.glb"
+  },
+  {
+    "id": "bass",
+    "name": "Largemouth Bass",
+    "description": "A classic catch. Puts up a real fight.",
+    "rarity": "uncommon",
+    "size": "medium",
+    "habitat": "lake",
+    "color_primary": "#5A7A3A",
+    "color_secondary": "#C8B86A",
+    "aquarium_value": 40,
+    "catch_difficulty": 4,
+    "model": "res://assets/models/fish/bass.glb"
+  },
+  {
+    "id": "catfish",
+    "name": "Catfish",
+    "description": "A whiskered bottom-dweller. Loves the dark.",
+    "rarity": "uncommon",
+    "size": "medium",
+    "habitat": "river",
+    "color_primary": "#6B5A3E",
+    "color_secondary": "#A0896A",
+    "aquarium_value": 35,
+    "catch_difficulty": 3,
+    "model": "res://assets/models/fish/catfish.glb"
+  },
+  {
+    "id": "koi",
+    "name": "Koi",
+    "description": "Elegant and prized. A centrepiece for any aquarium.",
+    "rarity": "rare",
+    "size": "large",
+    "habitat": "pond",
+    "color_primary": "#E84040",
+    "color_secondary": "#F5F0E8",
+    "aquarium_value": 120,
+    "catch_difficulty": 6,
+    "model": "res://assets/models/fish/koi.glb"
+  },
+  {
+    "id": "trout",
+    "name": "Rainbow Trout",
+    "description": "A shimmering beauty from cold mountain streams.",
+    "rarity": "rare",
+    "size": "medium",
+    "habitat": "river",
+    "color_primary": "#7AC4A0",
+    "color_secondary": "#E87090",
+    "aquarium_value": 90,
+    "catch_difficulty": 7,
+    "model": "res://assets/models/fish/trout.glb"
+  },
+  {
+    "id": "anglerfish",
+    "name": "Anglerfish",
+    "description": "A bizarre deep-sea legend. Very hard to catch.",
+    "rarity": "legendary",
+    "size": "medium",
+    "habitat": "ocean",
+    "color_primary": "#2A1A3E",
+    "color_secondary": "#60D4FF",
+    "aquarium_value": 500,
+    "catch_difficulty": 10,
+    "model": "res://assets/models/fish/anglerfish.glb"
+  }
+]

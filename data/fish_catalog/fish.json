@@ -1,0 +1,62 @@
+[
+  {
+    "id": "goldfish",
+    "name": "Goldfish",
+    "rarity": "common",
+    "size": "small",
+    "habitat": "lake",
+    "description": "A cheerful little fish. A classic first catch.",
+    "aquarium_min_size": "small",
+    "catch_depth": "shallow",
+    "color_primary": "#F4A236",
+    "color_secondary": "#FFFFFF"
+  },
+  {
+    "id": "bass",
+    "name": "Largemouth Bass",
+    "rarity": "uncommon",
+    "size": "medium",
+    "habitat": "lake",
+    "description": "A feisty fighter. Puts up a real struggle.",
+    "aquarium_min_size": "medium",
+    "catch_depth": "mid",
+    "color_primary": "#4A7C3F",
+    "color_secondary": "#C8B89A"
+  },
+  {
+    "id": "trout",
+    "name": "Rainbow Trout",
+    "rarity": "uncommon",
+    "size": "medium",
+    "habitat": "river",
+    "description": "Beautiful pink streaks along its silver body.",
+    "aquarium_min_size": "medium",
+    "catch_depth": "mid",
+    "color_primary": "#A8C5DA",
+    "color_secondary": "#E8A0B0"
+  },
+  {
+    "id": "catfish",
+    "name": "Catfish",
+    "rarity": "uncommon",
+    "size": "large",
+    "habitat": "lake",
+    "description": "A bottom-dweller with magnificent whiskers.",
+    "aquarium_min_size": "large",
+    "catch_depth": "deep",
+    "color_primary": "#6B5B45",
+    "color_secondary": "#8B7B65"
+  },
+  {
+    "id": "clownfish",
+    "name": "Clownfish",
+    "rarity": "rare",
+    "size": "small",
+    "habitat": "ocean",
+    "description": "Striking orange and white. Surprisingly brave.",
+    "aquarium_min_size": "small",
+    "catch_depth": "shallow",
+    "color_primary": "#FF6B2B",
+    "color_secondary": "#FFFFFF"
+  }
+]
